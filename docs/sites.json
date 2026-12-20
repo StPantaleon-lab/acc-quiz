@@ -1,0 +1,20 @@
+[
+ {
+  "name": "main",
+  "title": "医学クイズ",
+  "url": "https://stpantaleon-lab.github.io/MedicalQuiz/",
+  "me": false
+ },
+ {
+  "name": "account",
+  "title": "簿記",
+  "url": "",
+  "me": true
+ },
+ {
+  "name": "judicial",
+  "title": "司法書士",
+  "url": "https://stpantaleon-lab.github.io/jud-quiz/",
+  "me": false
+ }
+]

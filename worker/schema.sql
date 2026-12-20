@@ -1,0 +1,1 @@
+/home/pelagius/github/StPantaleon-lab/med-quiz/worker/schema.sql
